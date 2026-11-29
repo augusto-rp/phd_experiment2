@@ -16,7 +16,7 @@ Analysis of the form and flow of the conversation will also be conducted in orde
 
 
 **Repository Contents**
-data/ — Preprocessing, raw codification (without trnascription) and ENA adjacency matrices.
+data/ — Preprocessing, raw codification (without transcription) and ENA adjacency matrices.
 
 >note: I commit to attempt to upload a version of the transcripts with sensitive information removed, to the extent permitted by the corresponding research ethics committee. However, I cannot guarantee this. In any case, if it is not possible to include a transcript, the spreadsheets containing the coding data for each experimental record will still be uploaded.
 

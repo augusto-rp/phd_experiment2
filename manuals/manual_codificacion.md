@@ -695,12 +695,12 @@ También la usaremos para codificar metacomentarios sobre la situación interacc
 
 - **Heteroglosia:Contraer:Proclamar:Reforzar:Justificar**
 
-Implican una consecuencialidad. Dado X --> entonces/por lo tanto/de acuerdo/en consecuencia/ --> Y
+Implican una consecuencialidad. Dado X $\rightarrow$ entonces/por lo tanto/de acuerdo/en consecuencia/ $\rightarrow$ Y
 Son dialógicas en tanto involucran a la voz textual en una disposicion persuasiva
 
 >[!Example]
->- "Viéndolo de forma súper práctica, quemar una micro es la peor inversión de la vida" --> La idea de que es uan mala inversión usa un argumento para justificar un rechazo a la quema de micros. No es solo que se está en cotnra de ella, es que se stá en contra porque es una mala inversión.
->- "Las leyes se pueden interpretar así, ese es el miedo que tengo" --->El miedo de la hablante [pronunciamiento] está jsutificado por cierta interpretación de la ley
+>- "Viéndolo de forma súper práctica, quemar una micro es la peor inversión de la vida" --> La idea de que es una mala inversión usa un argumento para justificar un rechazo a la quema de micros. No es solo que se está en contra de ella, es que se está en contra porque es una mala inversión.
+>- "Las leyes se pueden interpretar así, ese es el miedo que tengo" --->El miedo de la hablante [pronunciamiento] está justificado por cierta interpretación de la ley
 
 
 
@@ -789,22 +789,22 @@ En caso que no se vea bien la negrita las categorías a usar son (entre parentes
 
 
 
-Si bien se espera que se hayan revisado algunos textos que expliquen el sistema de <span style="font-variant: small-caps;">actitud</span>, voy a realizar un breve punteo de algunas ideas importantes a tener en mente al momento de codificar.
-- La actitud no es un fenómeno aislado, se contruye en relación con otros. Es decir, implica un posicionamiento frente a un hecho, evento, o conducta. Al momento de codificar entonces no basta con solo fijarnos en las palabras que se usan para calificar algo, hay que entender como esas palabras están vinculadas con el contexto más amplio de la interacción que se está llevando a cabo.
+Si bien se espera que se hayan revisado algunos textos que expliquen el sub-sistema de <span style="font-variant: small-caps;">actitud</span>, voy a realizar un breve punteo de algunas ideas a tener en mente al momento de codificar.
+- La actitud no es un fenómeno aislado, se contruye en relación con otros. Implica un posicionamiento frente a un hecho, evento, o conducta. Al momento de codificar entonces no basta con solo fijarnos en las palabras que se usan para calificar algo, hay que entender como esas palabras están vinculadas con el contexto más amplio de la interacción que se está llevando a cabo.
 >[!Example] 
 >- "La policia está actuando de forma super agresiva"
->Para alguien típicamente de izquierda esto puede ser una crítica, pero para alguien que cree que el principal deber del estado es garantizar la seguridad esta frase puede ser indicativa de resolutividad. Por lo tanto, tenemos que ver la relación con el texto circundante.
+>Para alguien típicamente de izquierda esto puede ser una crítica, pero para alguien que cree que el principal deber del estado es garantizar la seguridad esta frase puede ser indicativa de resolutividad. Por lo tanto, tenemos que ver la relación con el texto circundante (cotexto).
 
-- Por lo mismo la actitud puede servir para establecer vínculos de afinidad, distancia, o conflicto. Acá la relación de actitud con los análisis de COMPROMISO, son super útiles, pues nos permiten entender como se construye una voz colectiva o propia alineada o desalineada con otros.
-A veces la identificación del tipo de función retórica nos va a ayudar a entender qué tipo de actitud se está realizando. Por lo mismo (y esto es solo basado en mi experiencia) recomiendo siempre codificar primero el sistema de COMPROMISO y despúes el de ACTITUD.
+- Por lo mismo las valoraciones actitudinales sirven para establecer vínculos de afinidad, distancia, o conflicto. Acá el análisis del sub-sistema de <span style="font-variant: small-caps;">actitud</span> con los análisis del sub-sistema de <span style="font-variant: small-caps;">compromiso</span>, son super útiles, pues nos permiten entender como se construye una voz colectiva o propia alineada o desalineada con otros.
+A veces la identificación del tipo de función retórica nos va a ayudar a entender qué tipo de actitud se está realizando. Por lo mismo (y esto es solo basado en mi experiencia) recomiendo siempre codificar primero el sistema de <span style="font-variant: small-caps;">compromiso</span> y despúes el de <span style="font-variant: small-caps;">actitud</span>.
 
 - **LA DISTINCION ENTRE ACTITUD INVOCADA Y ACTITUD INSCRITA ES FUNDAMENTAL**
-Para profundizar más en esto recomiendo *e n c a r e c i d a m e n t e* leer [DON, 2016](https://link.springer.com/article/10.1186/s40554-016-0033-1) que entrega una serie de recursos muy utiles para identificar actitudes invocadas y sus distintos "grados"
+Para profundizar más en esto recomiendo *e n c a r e c i d a m e n t e* leer [DON, 2016](https://link.springer.com/article/10.1186/s40554-016-0033-1) que entrega una serie de recursos muy útiles para identificar actitudes invocadas y sus distintos "grados"
 
 >[!NOTE]
 Si bien en la codificación no se hará distintiones entre actitud invocada e inscrita, es importante estar atento a ello pues es común que los desacuerdos se expresen más de forma invocada que inscrita, em especial en contextos en que hay personas con distintas creencias políticas.
 
-En la pagina 9 de este texto se presenta una clina de modos de invocacion de actitudes. Que van desde evocacion (que implica señales textuales que "marcan" cierta actitud ) hasta evocación (que implica el uso de elementos experienciales que dan a entender algo).
+En la página 9 de este texto se presenta una clina de modos de invocación de actitudes. Que van desde provocación (que implica señales textuales que "marcan" cierta actitud ) hasta evocación (que implica el uso de elementos experienciales que dan a entender algo).
 
 ![image of don 2016 invocation cline](don(2016)-invocationcline.jpg)
 
@@ -813,7 +813,7 @@ En la pagina 9 de este texto se presenta una clina de modos de invocacion de act
 > Partir siempre con codificación de evaluaciones inscritas y solo una vez finalizadas estas pasar a registrar las invocadas.
 
 
-- Recordemos que el subsistema de ACTITUD se divide a su vez en tres:
+- Recordemos que el sub-sistema de <span style="font-variant: small-caps;">actitud</span> se divide a su vez en tres:
 
   -**AFECTO:** Emociones y disposiciones al valorar algo
   -**JUICIO:** Valoración de personas y sus acciones
@@ -835,18 +835,19 @@ Enunciados o formulaciones que caracterizan de forma positiva o negativa el car�
 
 
 Al momento de codificar afecto es importante tener claro que **no por hablar de emociones se está valorando afectivamente algo**.
->Lo siguiente está en el Capitulo de Thompson(2014) en el libro "Evaluation in Context"
 
-- El uso de lexis emocional al hacer referencia a hechos históricos se trata más de apreciación. Es importante preservar en la categoría de afecto un criterio de Transitividad en que haya un experimentante a quien se le atribuye el proceso afectivo descrito.
-- Así mismo es importante identificar una fuente del afecto. El uso de lexis emocional para describir a alguien no debe ser clasificado de esta manera ("Ella es una persona feliz"), acá se trata más bien e un juiico de estima
+>Lo siguiente está en el Capitulo de Thompson(2014) en el libro "Evaluation in Context":
 
-En conclusión a lo anterior el autor señala que solo se codifica afecto a aquellos casos en que el habla emocional haga referencia a un afecto dirigido a una relación entre un experimentante y una fuente.
+- El uso de lexis emocional al hacer referencia a hechos históricos se trata más de apreciación (ver más adelante). Es importante preservar en la categoría de afecto un criterio de Transitividad en que haya un experimentante a quién se le atribuye el proceso afectivo descrito.
+- Así mismo es importante identificar una fuente del afecto. El uso de lexis emocional para describir a alguien no debe ser clasificado de esta manera. Por ejemplo, al decir:*"Ella es una persona feliz"*  se está haciendo un juicio de estima a través de una descripción de un modo de ser.
+
+En conclusión, Thompson señala que solo se codifica como afecto aquellos casos en que el habla emocional hace referencia a un afecto dirigido a una relación entre un experimentante y una fuente.
 En sus propias palabras:
 
 >[!NOTE]
 >I would argue that affect should be limited to interactant-sourced directed feeling. Other types of construal of feeling, falling under the broader category of ‘emotion talk’, should be treated as sharing with affect the general characteristic of providing a particular kind of what we might call ‘textual relief’ – adding emotional light and shade to the discourse – for a range of purpose. p.56
 
-Para la codificación que haremos este será el nivel de Actitud más sencillo de codificar.
+Para la codificación que haremos este será el nivel de <span style="font-variant: small-caps;">actitud</span> más sencillo de codificar. Entre parentésis se indica el código que se usará en la codificación.
 
 - **Afecto negativo** (afecto_n)
 >[!EXAMPLE]
@@ -857,16 +858,16 @@ Para la codificación que haremos este será el nivel de Actitud más sencillo d
 
 - **Afecto positivo** (afecto_p)
 >[!EXAMPLE]
->- "Me gustaría ver nuevas regulaciones" -->Irrealis
->- "Ella quedo satisfecha con lo que paso en el senado"
+>- "Me gustaría ver nuevas regulaciones" --> Irrealis
+>- "Ella quedó satisfecha con lo que pasó en el senado"
 >- "Me da tranquilidad saber que se persiguen a los criminales"
->- "Gabriel quedo contento con su nuevo libro"
+>- "Gabriel quedó contento con su nuevo libro"
 
-Una categoría con la que se puede confundir afecto es con reacción (ver más abajo). Hay enunciaciones que hablan del impacto que generan ciertos entes ("esa iamgen está brigida"). El criterio para identificar entre afecto y reacción es **¿Hay un experimentante en la cláusula?** y **¿Se trata de una clausula mental?**
+Una categoría con la que se puede confundir afecto es con reacción (ver más abajo). Hay enunciaciones que hablan del impacto que generan ciertos entes ("esa iamgen está brigida"). El criterio para identificar entre afecto y reacción es **¿Hay un experimentante en la cláusula?** y **¿Se trata de una claúsula mental?**
 Solo en caso de que la respuesta a ambas sea sí se codifica como afecto
 
 - "Me da miedo la imagen [afecto_n]" $\rightarrow$ Hay alguien que experimenta el miedo como proceso mental
-- "La imagen da miedo [reaccion_n]" $\rightarrow$ Si bien en estricto rigor para que una imagen de miedo alguien debe de sentirlo, acá se esta describiendo una propiedad de la imagen (la de dar miedo). El miedo se vuelve una propiedad de la imagen
+- "La imagen da miedo [reaccion_n]" $\rightarrow$ Si bien en estricto rigor para que una imagen de miedo alguien debe de sentirlo, acá se está describiendo una propiedad de la imagen (la de dar miedo).
 
 
 ### JUICIO: 
@@ -874,9 +875,9 @@ Solo en caso de que la respuesta a ambas sea sí se codifica como afecto
 Valoraciones centradas en las conductas o creencias de individuos específicos o grupos de personas (más o menos especificados). 
 
 Hay casos límite en que se habla de grupos de personas pero que tienen un comportamietno más similar a una entidad no humana. Por ejemplo: "El estado" o "El gobierno" son instituciones que se pueden evaluar usando un lenguaje típicamente asociado a personas "son corruptos", y por lo tanto entrarían en esta categoría. 
-Sin embargo, el criterio que usaremos, es que cuando se habla de grupos de personas con un orden institucional o reglamentario los trataremos como entidades no humanas. Con este mismo criterio halar de grupso humanos amplios como "la izquierda" o "la derecha" sí entraría en la categoría de juicio, ya que "la izquierda" no tiene en si misma un orden institucional. Por el contrario, si se habla de "La Democracia Cristiana" si estamos frente a una institucionalidad que entrega un orden no sujeto simplemente a la conducta de los individuos.
+Sin embargo, el criterio que usaremos, es que cuando se habla de grupos de personas con un orden institucional o reglamentario los trataremos como entidades no humanas. Con este mismo criterio hablar de grupos humanos amplios como "la izquierda" o "la derecha" sí entraría en la categoría de juicio, ya que "la izquierda" no tiene en sí misma un orden institucional. Por el contrario, si se habla de "La Democracia Cristiana" si estamos frente a una institucionalidad que entrega un orden no sujeto simplemente a la conducta de los individuos.
 
-- **ESTIMA SOCIAL:** Enunciados o formulaciones que responden de forma positiva o negativa a características de individuos típicamente asociados a habilidades o capacidades que generan admiración o crítica hacia estos. 
+- **ESTIMA SOCIAL:** Enunciados o formulaciones que responden de forma positiva o negativa a características de individuos asociados a habilidades o capacidades que generan admiración o crítica hacia estos. 
 Típicamente en los juicios de estima social se trata de comentarios que responden a la normalidad, capacidad o tenacidad de una persona o grupo.
   
 >[!EXAMPLE] Ejemplo de estima social negativa (estimasocial_n)
@@ -886,38 +887,38 @@ Típicamente en los juicios de estima social se trata de comentarios que respond
 
 >[!EXAMPLE] Ejemplo de estima social positiva (estimasocial_p)
 >- "Logramos generar un cambio presionando al gobierno" --> Se pone de relieve capacidad de influencia
->- "No le deberían hacer nada a quien anda marchando piola" ---> La conducta de "marchar piola" se valora como Comportamiento aceptable que no merece sanción o reproche de capacidad
+>- "No le deberían hacer nada a quien anda marchando piola" ---> La conducta de "marchar piola" se valora como comportamiento aceptable que no merece sanción o reproche
 
  
-- **SANCIÓN SOCIAL:** Enunciados o formulaciones que responden de forma positiva o negativa a características de individuos típicamente asociados a la moralidad o fidelidad de sus acciones o creencias. 
+- **SANCIÓN SOCIAL:** Enunciados o formulaciones que responden de forma positiva o negativa a características de individuos asociados a la moralidad o fidelidad de sus acciones o creencias. 
 Típicamente en los juicios de sanción social se trata de comentarios que responden a la integridad, honestidad, y moralidad de una persona o grupo
 
 
 >[!EXAMPLE] Ejemplo de sanción social negativa (sansionsocia_n)
->- "Los comunistas son unos manipuladores" --->Sancion social engativa sobre la integridad de un grupo de personas en función de su identidad política
->- "Quemar una micro no tiene nada de "legítima protesta" -->Se cuestiona la integridad moral de la conducta de quemar una micro
+>- "Los comunistas son unos manipuladores" ---> Sancion social enegativa sobre la integridad de un grupo de personas en función de su identidad política
+>- "Quemar una micro no tiene nada de "legítima protesta" --> Se cuestiona la integridad moral de la conducta de quemar una micro
 
   
 >[!EXAMPLE] Ejemplo de sanción social positiva (sansionsocia_p)
->- "Yo le agregaría que estamos de acuerdo en que el vandalismo duro sí hay que castigarlo firme, para que en la hoja no suene a que lo avalamos" -->voz_a_mnf:pronunciamiento+justificación que busca mostrar que los participantes se están comportando de forma ética (no avalando protesta)
->- "Yo no voy a firmar nada que valide el vandalismo." --->Similar a lo anterior la negación aquí afirma alineamiento de hablante con un valor de integridad moral desde su perspectiva
+>- "Yo le agregaría que estamos de acuerdo en que el vandalismo duro sí hay que castigarlo firme, para que en la hoja no suene a que lo avalamos" --> voz_a_mnf:pronunciamiento+justificación que busca mostrar que los participantes se están comportando de forma ética (no avalando protesta)
+>- "Yo no voy a firmar nada que valide el vandalismo." ---> Similar a lo anterior la negación aquí afirma alineamiento de hablante con un valor de integridad moral desde su perspectiva
 
 
 ### APRECIACION: 
 
 Se refiere a enunciados o formulaciones que evaluán de forma positiva o negativa productos, procesos y entidades no humanas de origen natural, manufacturado, insitucional o abstracto. En caso que se hable de entes humanos como entes abstractos (por ejemplo "el papa" como símbolo de poder religioso y no como individuo) particular se puede incluir en esta categoría.
 
-Recordar además que en base a lo señalado en la sección anterior consideramos aquí tambien valoraciones en torno a conductas de grupos humanos en el marco de un orden institucional ("Carabineros actúa de forma desproporcionada" sería Apreciación, mientras que "Ese carabinero actúo de forma desproporcionada sería Juicio)
+Recordar además que en base a lo señalado en la sección anterior consideramos aquí también valoraciones en torno a conductas de grupos humanos en el marco de un orden institucional ("Carabineros actúa de forma desproporcionada" sería Apreciación, mientras que "Ese carabinero actúo de forma desproporcionada sería Juicio)
 
-La nominalización es particularmente desafiante. La nominalización (o sustantivación) es el proceso lingüístico por el cual se transforma una palabra que pertenece a otra categoría gramatical (como un verbo o un adjetivo) en un sustantivo. Por ejemplo decir: "El operativo militar en el territorio ocupado" vuelve una acción (invasión, matanza, control) en un sustantivo "operativo militar"
+La nominalización es particularmente desafiante. La nominalización es el proceso lingüístico por el cual se transforma una palabra que pertenece a otra categoría gramatical (como un verbo o un adjetivo) a un sustantivo. Por ejemplo decir: "El operativo militar en el territorio ocupado" vuelve una acción (invasión, matanza, control) en un sustantivo "operativo militar"
 
-Cuando un comportamiento es nominalizado esta entre un acción y un producto. Se podría pensar que es una apreciacion o un juicio. El criterio de Thompson, 2014 (en Evaluation in Context), es basarse en la lexis, el hecho que se hable de una maenra y no otra es informativo (esta es una orientación paradigmática). Por lo que decir "La pelicula era inteligente", teóricamente se puede descomponer en "La película fue hecha por el director de forma inteligente", pero lo cierto es que no se decidio eso, el peso se puso sobre la pelicula, no el director.
+Cuando un comportamiento es nominalizado esta entre un acción y un producto. Por lo tanto se podría pensar que es una apreciacion o un juicio. El criterio de Thompson, 2014 (en Evaluation in Context), es basarse en la lexis usada: el hecho que se hable de una manera y no otra es informativo (esta es una orientación paradigmática). Por lo que decir "La pelicula era inteligente", teóricamente se puede descomponer en "La película fue hecha por el director de forma inteligente", pero lo cierto es que en la cláusula el peso se puso sobre la pelicula, no el director, por loq ue estaríamos hablando de una apreciación.
 
 - **REACCION:** Valoraciones en torno al impacto que la entidad tiene sobre hablante o audiencia.
 
 >[!EXAMPLE]
->- ejemplo de reaccion_p: "Oye, sí, qué cuático eso del segundo panel" -->Esto se vuelve valoración positiva en tanto el texto circundante permtia verificar que se está señalando acuerdo
->- ejemplo de reaccion_n: ""El primer meme está medio brígido" -->Se menciona la reacción que genera una imagen (es )
+>- ejemplo de reaccion_p: "Oye, sí, qué cuático eso del segundo panel" --> Esto se vuelve valoración positiva en tanto el texto circundante permita verificar que se está señalando acuerdo
+>- ejemplo de reaccion_n: ""El primer meme está medio brígido" --> Se menciona la reacción que genera una imagen
 
 - **VALUACION:** Valoraciones en torno al valor estético, práctico o moral que tiene la entidad.
 
@@ -928,19 +929,19 @@ Cuando un comportamiento es nominalizado esta entre un acción y un producto. Se
 - **COMPOSICIÓN:** Valoraciones en torno a la estructura del evento/entidad o modo en que este es presentado
 
 >[!EXAMPLE]
->- ejemplo de composicion_p: "Eso balancea super bien lo que hemos dicho" --> "Ese balancea" hace referencia a la forma en que se presenta una idea
+>- ejemplo de composicion_p: "Eso balancea super bien lo que hemos dicho" --> "Eso balancea" hace referencia a la forma en que se presenta una idea
 >- ejemplo de composicion_n: "Igual yo creo que el meme de Bob Esponja exagera la nota para el otro lado" --> Acá no se habla de la reacción que genera, sino de la forma en que está hecho (exageradamente)
 
 
-Además para nuestra codificación utilizaremos 4 categorías más propuestas por Oteizan y Pinuer (2019) que buscan dar mayor precisión *"para el análisis de eventos, situaciones y procesos históricos, sociales, culturales, económicos, u otros, es necesario trabajar con categorías más precisas que permitan explorar las maneras en que se legitiman y deslegitiman eventos, procesos y situaciones en el discurso que no responden a objetos semióticos ni a fenómenos naturales."* (p.216)
+Además, para nuestra codificación utilizaremos 4 categorías más propuestas por Oteiza y Pinuer (2019) que buscan dar mayor precisión *"para el análisis de eventos, situaciones y procesos históricos, sociales, culturales, económicos, u otros"* Ya que para estas *" es necesario trabajar con categorías más precisas que permitan explorar las maneras en que se legitiman y deslegitiman eventos, procesos y situaciones en el discurso que no responden a objetos semióticos ni a fenómenos naturales."* (p.216)
 
 - **CONFLICTIVIDAD:** Construcción discursiva de relaciones de poder en un momento histórico más o menos definido temporalmente al interior de una sociedad o entre comunidades sociales en las que se manifiesta tensión, oposición o contradicción de valores, relaciones sociales, sobre liderazgos políticos y económicos u otros, expresados con diferentes grados de radicalidad y/o de violencia.
 
 >[!EXAMPLE]
->- ejemplo de conflictividad_p: "La lucha armada era la única solución en esos momentos de represión" --> Se valora de foram positiva la lucha armada en función de un contexto de alta conflcitividad (represión). Si se hablara de las consecuencia de esa lucha armada pasaría a ser aprecacion:impacto
->- ejemplo de conflictividad_n: "Los tribunales son incapaces de lidiar con el problema del narcotráfico por culpa de las garantías a los crimiales" -->Se identifca un conflicto entre lidiar con narcotrafico vs garantías. Hablante señala consecuencias negativas de este conflicto
+>- ejemplo de conflictividad_p: "La lucha armada era la única solución en esos momentos de represión" --> Se valora de forma positiva la lucha armada en función de un contexto de alta conflcitividad (represión). Si se hablara de las consecuencia de esa lucha armada pasaría a ser aprecacion:impacto
+>- ejemplo de conflictividad_n: "Los tribunales son incapaces de lidiar con el problema del narcotráfico por culpa de las garantías a los crimiales" -->Se identifica un conflicto entre lidiar con narcotrafico vs garantías. Hablante señala consecuencias negativas de este conflicto
 
-- **PODER:** Refiere a la representación de eventos o procesos en los que se muestra el ejercicio del poder desde posiciones dominantes o de resistencia en contextos de desigualdad social. Como dimensión de acción de los seres humanos, puede manifestarse en todas las esferas de la vida social.
+- **PODER:** Se refiere a la representación de eventos o procesos en los que se muestra el ejercicio del poder desde posiciones dominantes o de resistencia en contextos de desigualdad social. Como dimensión de acción de los seres humanos, puede manifestarse en todas las esferas de la vida social.
 
 >[!EXAMPLE]
 >- ejemplo de poder_p: "El Estado tiene que dar seguridad. Punto. Y castigar al que la rompe."--> Este enunciado da cuenta de una visión positiva  del ejercicio de poder del estado sobre la seguridad.
@@ -950,9 +951,9 @@ Además para nuestra codificación utilizaremos 4 categorías más propuestas po
 
 >[!EXAMPLE]
 >- ejemplo de impacto_p: "Gracias a lo que pasó ahora podemos descansar los fines de semana" --> Un hecho histórico es planteado como positivo en función de las consencuencias actuales.
->- ejemplo de impacto_n: "El estallido social solo sirvio para acabar con la economía" --> Un hecho histórico es es visto como relevante solo en función de una consecuencias negativa.
+>- ejemplo de impacto_n: "El estallido social solo sirvio para acabar con la economía" --> Un hecho histórico es visto como relevante solo en función de una consecuencias negativa.
 
-- **INTEGRIDAD:** Alude a valoraciones de naturaleza moral o legal. Similar a JUICIO:Sancion Social pero aplicado a proceos y eventos históricos, legales, sociales y culturales.
+- **INTEGRIDAD:** Alude a valoraciones de naturaleza moral o legal. Similar a JUICIO:Sanción Social pero aplicado a procesos y eventos históricos, legales, sociales y culturales.
 
 >[!EXAMPLE]
 >- ejemplo de integridad_p: "El Registro de Vándalos es para los que queman y destruyen, no para el que anda marchando piola." --> Se plantea que la ejecución de proyecto de ley se va a realizar de forma igualitaria
@@ -1031,12 +1032,12 @@ Al igual que sucede con las funciones retóricas, múltiples valoraciones pueden
 
 
 >[!INFO]
-> OTROS CASOS DE INTERES DURANTE CODIFICACIÓN
+> OTROS CASOS DE INTERÉS DURANTE CODIFICACIÓN
 >- "Solo se codifican aquellas valoraciones sobre la temática del estímulo o la tarea que se realiza".
 > - "Yo soy buena para redactar, si quieren anoto" Es un juicio de estima social por capacidad positivo, pero no se codifica porque es sobre algo que no tiene que ver con la tarea que se realiza.
 >- Para cada codificación de VALORACION hay que marcar la entidad que se está valorando. Esto se explicará en más detalle en el manual técnico sobre la codificación
 >- Cuando solo se este citando (exv) lo que dice un tercero sobre algo no se codifica VALORACIÓN. Solo se codifica VALORACION cuando se trata de como hablanta evalua cierto tema
-> -"Ya, la primera imagen dice que la izquierda se queja de que la legítima protesta va a ser perseguida, pero que la protesta es buses quemados y destrozos. Jaja, bueno, algo de cierto tiene po."--->En este ejemplo solo el "algo de ceirto tiene po" se codificaria
+> -"Ya, la primera imagen dice que la izquierda se queja de que la legítima protesta va a ser perseguida, pero que la protesta es buses quemados y destrozos. Jaja, bueno, algo de cierto tiene po."---> En este ejemplo solo el "algo de ceirto tiene po" se codificaria, ya que el resto del turno solo está citando lo que dice la imagen.
 
 
 ### Regla de 3 pasos para saber si se codifica o no un enunciado con VALORACION
