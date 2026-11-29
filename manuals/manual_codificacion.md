@@ -268,8 +268,20 @@ Fase: Subsegmento dentro de una etapa, con funciones específicas (ej.: en la et
 
 # VALORACIÓN
 
-La <span style="font-variant: small-caps;">valoración</span> tiene que ver con la negociación de significados entre interlocutores reales o potenciales, de modo que cada enunciado entra en procesos de alineamiento o desalineamiento con otros. Esto ayuda a comprender los niveles y tipos de solidaridad ideológica que los autores mantienen con sus posibles lectores u oyentes.
+El sistema de <span style="font-variant: small-caps;">valoración</span> tiene que ver con la negociación de significados entre interlocutores reales o potenciales, de modo que cada enunciado entra en procesos de alineamiento o desalineamiento con otros. Esto ayuda a comprender los niveles y tipos de solidaridad ideológica que los autores mantienen con sus posibles lectores u oyentes.
 >Texto Original: <span style="font-variant: small-caps;">appraisal</span> has to do with the negotiation of meanings among real or potential interlocutors, such that every utterance enters into processes of alignment or misalignment with others, helping us to understand the levels and types of ideological solidarity that authors maintain with their potential readers/listeners. En Schleppegrell & Oteiza (2017), p.457. Del "The Routledge Handbook of Systemic Funcional Linguistics"
+
+El sistema de <span style="font-variant: small-caps;">valoración</span> se divide a su vez en 3 sub-sistemas. En este manual solo veremos en profundidad los de <span style="font-variant: small-caps;">compromiso</span> y <span style="font-variant: small-caps;">actitud</span> ya qe estos serán el centro de atención. Se mencionará hacia el final un breve resumen del sub-sistema de <span style="font-variant: small-caps;">gradación</span> para tener nociones generales de este. De igual manera en la literatura recomendada se aborda este en mayor profundidad.
+**Estos sub-sistemas operan siempre en conjunto**
+
+```mermaid
+graph LR
+
+VALORACION ---  a@{ shape: comment, label: "Compromiso"}  & b@{ shape: comment, label: "Actitud"} & c@{ shape: comment, label: "Gradacion"}
+
+```
+
+
 
 ## Codificación de VALORACION:Compromiso
 
@@ -1046,6 +1058,38 @@ Al igual que sucede con las funciones retóricas, múltiples valoraciones pueden
 - ¿Es paráfrasis neutral (extravocalizada)? Si solo describe el contenido del estímulo sin tomar postura ni matizar $\rightarrow$ No se codifica. 
 - ¿Hay posicionamiento evaluativo (inscrito o evocado)? Solo si la respuesta es sí, se procede a codificar Actitud.
 
+
+## Algunas Observaciones sobre el subsistema de <span style="font-variant: small-caps;">gradacion</span>
+
+Escala los significados en términos de **Fuerza** o de **Contenido**, lo que puede generar cambios en significados de una misma valoración.
+
+
+Veamos por ejemplo las siguientes frases:
+
+>[!EXAMPLE]
+>- "Lo que dice la ministra es falso"
+>- "Lo que dice la ministra es una gran mentira"
+>- "Lo que dice la ministra parece una pequeña mentira"
+
+Los tres casos comparten una central: el dicho de la minsitra no es verídico. Sin embargo, el uso de distintas lexis (mentira/falso) y calificadores (gran/pequeña) modifica la fuerza de la falsedad de lo que dice. Acá se observa un ejemplo de cambios en la **FUERZA** 
+
+De la misma manera se peude modificar los bordes de ciertas categorías o fenómenos experienciales. Por ejemplo
+
+>[!EXAMPLE]
+>- "Esto es una verdadera mentira"
+>- "Esto es una aparente mentira""
+
+En los dos casos se trata algo ("esto") como un mentira, pero el grado en que esto es una mentira varia en que tan auténticamente es una mentira. Este es un ejemplo de ccambio en el **Foco**
+
+Los textos recomendados deberían dar una visión más profunda de este subsistema, las razones por la que se menciona aquí es porque
+- Distintas funciones retóricas se conjugan con recursos de gradación para dar cuenta de la certeza de un posicionamiento
+  - "Me encuentro completamente en contra de esta ley" $\rightarrow$ Implica una refutación
+  - "Me encuentro parcialmente en contra de esta ley" $\rightarrow$ No se trata de una refutación, sugiere una consideración de otra perspectiva.
+- Dan pistas del tipo de hablante/personaje que se intenta construir
+  - "Era un auténtico líder político" $\rightarrow$ Le entrega cierta legitimidad a la persona de quién se habla $\rightarrow$ Juicio de estima social positiva
+  - "Aun trata de legitimarse frente a la población" $\rightarrow$ Da cuenta de un proceso que no está finalizado
+  
+Por lo que si bien no los vamos a codificar, al menos ser capaz de identificar cuando se realiza una gradación puede ayudar en la codificación de los sub-sistemas de <span style="font-variant: small-caps;">compromiso</span> y <span style="font-variant: small-caps;">actitud</span>
 
 ---
 ---
