@@ -2,6 +2,24 @@
 # This code is an early version of the code I'll use to convert the raw coded files into the df I will sue to conduct the ENA
 
 
+
+
+# Dependencies ------------------------------------------------------------
+
+library(httr)
+library (tidyverse)
+library (dplyr)
+library(stringr)
+library(purrr)   
+library(ggplot2)
+library(writexl)
+
+
+# SETWD
+
+
+
+
 # Function to read codf_s0_#.xlsx files and assign them to h# objects in the global environment
 read_codf_files <- function() {
   # Get all matching files in the current directory
@@ -137,3 +155,10 @@ reduc_ena <- reduce_from_ena(ena)
 
 
 #### Now I have the object on which I will conduct the ENA
+
+# Create .csv to be use in analysis/ena_analysis.R
+
+
+write.csv(reduc_ena, "reduc_ena.csv", row.names = FALSE)
+
+

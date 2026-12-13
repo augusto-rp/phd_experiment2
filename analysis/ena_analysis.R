@@ -1,4 +1,26 @@
 
+# Use df build from code in data/
+
+# setwd to phd_experiment2
+
+
+# Dependencies ------------------------------------------------------------
+
+library(rENA)
+library(tma)
+library(readxl)
+library(httr)
+library (tidyverse)
+library (dplyr)
+library(stringr)
+library(purrr)   
+library(ggplot2)
+library(writexl)
+
+
+# Open file
+
+reduc_ena<-read.csv("data/reduc_ena.csv")
 
 
 
