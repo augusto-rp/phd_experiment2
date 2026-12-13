@@ -23,3 +23,6 @@ data/ — Preprocessing, raw codification (without transcription) and ENA adjace
 analysis/ — Processed data and code
 
 manuals/ — Methodological documentation, coding manuals, and citation references.
+
+
+**All names are pseudonymous**
