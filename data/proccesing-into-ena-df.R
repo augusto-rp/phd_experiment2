@@ -1,5 +1,5 @@
 
-# This code is an early version of the code I'll use to convert the raw coded files into the df I will sue to conduct the ENA
+# This code is an early version of the code I'll use to convert the raw coded files into the df I will use to conduct the ENA
 
 
 
@@ -17,47 +17,68 @@ library(writexl)
 
 # SETWD
 
-
+getwd()
 
 
 # Function to read codf_s0_#.xlsx files and assign them to h# objects in the global environment
 read_codf_files <- function() {
-  # Get all matching files in the current directory
-  files <- list.files(pattern = "^codf_s0_\\d+\\.xlsx$", full.names = TRUE)
+  # Match files like codf_p1_s.xlsx or codf_p12_h.xlsx
+  pattern <- "^codf_p(\\d+)_([hs])\\.xlsx$"
+  files <- list.files(pattern = pattern, full.names = TRUE)
   
-  # Extract the number from each filename (e.g., "codf_s0_1.xlsx" -> 1)
-  nums <- gsub(".*codf_s0_(\\d+)\\.xlsx", "\\1", basename(files)) # cambiar esto con nuevos nombres
+  # Build object names: codf_p1_s.xlsx -> g1_s
+  obj_names <- sub(pattern, "g\\1_\\2", basename(files))
   
-  # Read each file and assign to h# in the global environment
+  # Read each file and assign it in the global environment
   for (i in seq_along(files)) {
-    assign(paste0("h", nums[i]), readxl::read_xlsx(files[i]), envir = .GlobalEnv)
+    assign(obj_names[i], readxl::read_xlsx(files[i]), envir = .GlobalEnv)
   }
+  
+  invisible(obj_names)
 }
 
 # Run the function AGREGAR ALGO APRA CONSIDERAR RONDA
 read_codf_files()
 
 
+# Delete rows with full of NA. this rows dont containg any utterances but are created due to some value (suaully a dot) in the columnf of notes
+
+drop_na_id_rows <- function() {
+  g_names <- ls(pattern = "^g\\d+_[hs]$", envir = .GlobalEnv)
+  
+  for (name in g_names) {
+    obj <- get(name, envir = .GlobalEnv)
+    if (is.data.frame(obj) && "id" %in% names(obj)) {
+      obj <- dplyr::filter(obj, !is.na(id))
+      assign(name, obj, envir = .GlobalEnv)
+    }
+  }
+}
+
+drop_na_id_rows()
+
+
+
 # Dropping columns not relevant for analysis
 # Function to drop specified columns from all h# objects in the global environment
-drop_columns_from_h_objects <- function() {
+drop_columns_from_g_objects <- function() {
   # Get all object names starting with "h" followed by digits
-  h_names <- ls(pattern = "^h\\d+$", envir = .GlobalEnv)
+  g_names <- ls(pattern = "^g\\d+_[hs]$", envir = .GlobalEnv)
   
   # Loop through each h object and drop columns 5, 21-26
-  for (name in h_names) {
+  for (name in g_names) {
     obj <- get(name, envir = .GlobalEnv)
     # Ensure it's a data.frame or tibble
     if (is.data.frame(obj)) {
       # Drop columns 5, 21, 22, 23, 24, 25, 26
-      obj <- obj %>% select(-c(5, 21:26))
+      obj <- obj %>% select(-c(6, 22:27))
       assign(name, obj, envir = .GlobalEnv)
     }
   }
 }
 
 # Run the function
-drop_columns_from_h_objects()
+drop_columns_from_g_objects()
 
 
 #  Creating df for ENA with all possible codes
@@ -93,19 +114,28 @@ act <- c("estimasocial_p","estimasocial_n","sancionsocial_p","sancionsocial_n",
 
 
 
-to_ena <- function(h, cond, grupo) {
-  m <- as.matrix(h[grep("^(funcion|actitud)\\d+$", names(h))])
-  data.frame(condicion = cond, grupo = grupo, ronda = 1,turno=h$id,  #cambiar a que ronda sea en funcion 
-             speaker = h$speaker, movimiento = h$movimiento,
-             sapply(act, \(a) as.integer(rowSums(m == a, na.rm = TRUE) > 0)),
-             check.names = FALSE)
+
+to_ena <- function(name) {
+  g <- get(name, envir = .GlobalEnv)
+  m <- as.matrix(g[grep("^(funcion|actitud)\\d+$", names(g))])
+  
+  data.frame(
+    condicion  = sub("^g\\d+_([hs])$", "\\1", name),
+    grupo      = as.integer(sub("^g(\\d+)_[hs]$", "\\1", name)),
+    ronda      = g$ronda,
+    turno      = g$id,
+    speaker    = g$speaker,
+    movimiento = g$movimiento,
+    sapply(act, \(a) as.integer(rowSums(m == a, na.rm = TRUE) > 0)),
+    check.names = FALSE
+  )
 }
 
-ena <- rbind(
-  to_ena(h1, "H", 1), to_ena(h2, "H", 2),   # (object to bind, condition, group)
-  to_ena(h3, "S", 3), to_ena(h4, "S", 4),
-  to_ena(h5, "H",5)
-)
+
+g_names <- ls(pattern = "^g\\d+_[hs]$", envir = .GlobalEnv)
+ena <- dplyr::bind_rows(lapply(g_names, to_ena))
+
+
 
 
 ###### I can rewrite it with a reduced selection of categories for the analysis. As there asre some differences that are not as important when dealing with this kind of analysis
